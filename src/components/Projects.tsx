@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { CheckCircle2, Zap } from 'lucide-react'
+import { CheckCircle2, Zap, ExternalLink } from 'lucide-react'
 import { projects } from '../data'
 import SectionWrapper from './SectionWrapper'
 
@@ -28,9 +28,18 @@ export default function Projects() {
               <div className="flex flex-col md:flex-row md:items-start gap-6">
                 {/* Left: title + tech + impact */}
                 <div className="flex-1">
-                  <h3 className="font-bold text-xl mb-3 group-hover:opacity-80 transition-opacity" style={{ color: 'var(--text)' }}>
-                    {p.title}
-                  </h3>
+                  <div className="flex items-center justify-between mb-3 gap-2">
+                    <h3 className="font-bold text-xl group-hover:opacity-80 transition-opacity" style={{ color: 'var(--text)' }}>
+                      {p.title}
+                    </h3>
+                    {p.link && (
+                      <a href={p.link} target="_blank" rel="noopener noreferrer"
+                        className="flex-shrink-0 flex items-center gap-1 text-xs font-semibold px-3 py-1.5 rounded-full transition-all hover:scale-105"
+                        style={{ background: `color-mix(in srgb, ${p.color} 15%, transparent)`, color: p.color, border: `1px solid color-mix(in srgb, ${p.color} 30%, transparent)` }}>
+                        <ExternalLink size={11} /> GitHub
+                      </a>
+                    )}
+                  </div>
                   <div className="flex flex-wrap gap-2 mb-4">
                     {p.tech.map(t => (
                       <span key={t} className="text-xs px-2.5 py-1 rounded-full font-medium"
