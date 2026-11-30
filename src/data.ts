@@ -8,13 +8,13 @@ export const personal = {
 }
 
 export const about =
-  'I am a B.Tech CSE (AI & ML) student at BVRIT Hyderabad College of Engineering for Women with a CGPA of 9.06. Passionate about Artificial Intelligence, Machine Learning, Full-Stack Development, and solving real-world problems through technology. I enjoy building intelligent systems, developing scalable web applications, and continuously improving my problem-solving skills through coding challenges and projects.'
+  'I am a B.Tech CSE (AI & ML) student at BVRIT Hyderabad College of Engineering for Women with a CGPA of 9.03. Passionate about Artificial Intelligence, Machine Learning, Full-Stack Development, and solving real-world problems through technology. I enjoy building intelligent systems, developing scalable web applications, and continuously improving my problem-solving skills through coding challenges and projects.'
 
 export const education = [
   {
     institution: 'BVRIT Hyderabad College of Engineering for Women',
     degree: 'B.Tech CSE (AI & ML)',
-    score: 'CGPA: 9.06',
+    score: 'CGPA: 9.03',
     period: '2023 – 2027',
   },
   {
@@ -36,11 +36,11 @@ export const skills = [
   },
   {
     category: 'Core CS Fundamentals',
-    items: ['Data Structures & Algorithms', 'Object-Oriented Programming', 'DBMS'],
+    items: ['Data Structures & Algorithms', 'Object-Oriented Programming', 'DBMS', 'Computer Networks', 'Operating Systems'],
   },
   {
     category: 'AI & Machine Learning',
-    items: ['NLP', 'RAG (Retrieval-Augmented Generation)', 'Vector Embeddings', 'Semantic Search'],
+    items: ['NLP', 'LLM', 'RAG (Retrieval-Augmented Generation)', 'Vector Embeddings', 'Semantic Search'],
   },
   {
     category: 'Databases',
@@ -61,6 +61,7 @@ export const projects = [
       'Multi-turn conversation support',
     ],
     impact: 'Built during Amadeus Mentorship Program. Implemented top-K retrieval and context injection.',
+    link: 'https://github.com/AKHILA23WH1A0563/AIchatbot-project',
     color: '#6366f1',
   },
   {
@@ -75,6 +76,7 @@ export const projects = [
       'Attendance Reports',
     ],
     impact: 'FaceNet512 + RetinaFace integration, vector embeddings & similarity matching, 10+ REST APIs.',
+    link: 'https://github.com/sirichandana17/AI-based-Attendance-System',
     color: '#8b5cf6',
   },
   {
@@ -88,7 +90,23 @@ export const projects = [
       'Feedback and evaluation system',
     ],
     impact: 'Full-stack architecture with 15+ REST APIs and efficient backend-frontend integration.',
+    link: '',
     color: '#06b6d4',
+  },
+  {
+    title: 'CarDealership Inventory System',
+    tech: ['React', 'Node.js', 'Express', 'MySQL', 'JWT', 'Jest'],
+    features: [
+      '2 user roles (Admin & Customer)',
+      '6+ vehicle filters',
+      'Vehicle purchasing flow',
+      'Inventory management',
+      'JWT authentication',
+      'Automated backend testing',
+    ],
+    impact: 'Built 11 REST APIs for authentication, vehicle operations, purchases, and stock management with automated Jest testing. 2026.',
+    link: 'https://github.com/sirichandana17/Car-Dealership-Inventory-System',
+    color: '#10b981',
   },
 ]
 
