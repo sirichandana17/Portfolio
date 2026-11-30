@@ -7,7 +7,7 @@ const highlights = [
   { icon: <Brain size={22} />, label: 'AI & ML', desc: 'NLP, RAG, Vector DBs' },
   { icon: <Code size={22} />, label: 'Full-Stack', desc: 'React, Spring Boot' },
   { icon: <Cpu size={22} />, label: 'Problem Solver', desc: '350+ LeetCode' },
-  { icon: <Trophy size={22} />, label: 'CGPA 9.03', desc: 'B.Tech CSE AI&ML' },
+  { icon: <Trophy size={22} />, label: 'CGPA 9.06', desc: 'B.Tech CSE AI&ML' },
 ]
 
 export default function About() {
