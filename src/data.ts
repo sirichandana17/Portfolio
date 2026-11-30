@@ -90,7 +90,7 @@ export const projects = [
       'Feedback and evaluation system',
     ],
     impact: 'Full-stack architecture with 15+ REST APIs and efficient backend-frontend integration.',
-    link: '',
+    link: 'https://github.com/sirichandana17/Project-Idea-Portal',
     color: '#06b6d4',
   },
   {
